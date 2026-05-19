@@ -1,0 +1,33 @@
+# Model files (large binary files - download from Drive link)
+FRONTEND/models/*.keras
+FRONTEND/models/*.h5
+FRONTEND/models/*.pt
+FRONTEND/models/*.pth
+
+# Dataset files
+../DATASET/
+
+# Environment variables (contains API keys)
+FRONTEND/.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
